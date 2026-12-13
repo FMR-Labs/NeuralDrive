@@ -10,7 +10,6 @@
 
 #include <algorithm>
 
-// utiliser struct Parameters et NeuralDriveDSP::SetParam pour ne pas dupliquer les infos ?
 NeuralDrive::NeuralDrive(const InstanceInfo& info) : iplug::Plugin(info, MakeConfig(NlDe_kNumParams, kNumPresets))
 {
   GetParam(NlDe_kGain)->InitDouble("Gain", 0.3, 0.1, 0.999, 0.001);

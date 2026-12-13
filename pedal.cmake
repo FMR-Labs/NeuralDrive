@@ -8,5 +8,10 @@ list(APPEND PEDAL_SOURCES
   ${CMAKE_CURRENT_LIST_DIR}/NeuralDriveGUI.cpp
   ${_FMR}/FMR_Lib/FMR_Neural.cpp
   ${_FMR}/FMR_Lib/FMR_DSP_float.cpp
-  ${_FMR}/FMR_NeuralDrive/FMR_NeuralDrive.cpp
-  )
+  ${_FMR}/FMR_NeuralDrive/FMR_NeuralDrive.cpp)
+  
+if(MSVC)
+  set_source_files_properties(${_FMR}/FMR_Lib/FMR_Neural.cpp PROPERTIES COMPILE_OPTIONS "/arch:AVX2;/fp:fast")
+elseif(APPLE)
+  set_source_files_properties(${_FMR}/FMR_Lib/FMR_Neural.cpp PROPERTIES COMPILE_OPTIONS "-ffast-math")
+endif()
