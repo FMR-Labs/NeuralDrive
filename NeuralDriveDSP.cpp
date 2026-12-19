@@ -13,7 +13,7 @@ using iplug::sample;
 
 namespace
 {
-  // Ordre = EParams du VST3 autonome (hors footswitch). Noms stables : ne jamais les renommer.
+  // Ordre = EParams du VST3 autonome. Noms stables : ne jamais les renommer.
   constexpr const char* kParamNames[] = { "gain", "tone", "volume", "type",  "footsw"};
 
   // Valeurs initiales de NeuralDrive.cpp, normalisées 0..1.
@@ -166,7 +166,7 @@ void NeuralDriveDSP::ProcessEngine(sample** inputs, sample** outputs, int nFrame
       if( params.footSw == 1 )
 	  {
         SetLed(NlDe_kCtrlLED, LedRouge, 1.0f, 0);
-	    const float input = inputs[c][s];
+	    const float input = static_cast<float>(inputs[c][s]);
         inputPeak = std::max(inputPeak, std::fabs(input));
 	    levelColorLed(NlDe_kCtrlInputLED, inputPeak, 4.5f, moins9dB, moins3dB);
 

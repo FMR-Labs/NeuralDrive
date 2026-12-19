@@ -1,12 +1,12 @@
 #define PLUG_NAME "Neural Drive"
 #define PLUG_MFR "FMR-Labs"
-#define PLUG_VERSION_HEX 0x00010000
-#define PLUG_VERSION_STR "1.0.0"
+#define PLUG_VERSION_HEX 0x00010001
+#define PLUG_VERSION_STR "1.0.1"
 #define PLUG_UNIQUE_ID 'NlDe'
 #define PLUG_MFR_ID 'FMRL'
 #define PLUG_URL_STR "https://github.com/FMR-Labs"
 #define PLUG_EMAIL_STR "FMRLabsVST@gmail.com"
-#define PLUG_COPYRIGHT_STR "Copyright 2026 FMR"
+#define PLUG_COPYRIGHT_STR "Copyright 2026 FMR Labs"
 #define PLUG_CLASS_NAME NeuralDrive
 
 #define BUNDLE_NAME "Neural Drive"
@@ -38,6 +38,11 @@
 #define AUV2_VIEW_CLASS_STR "NeuralDrive_View"
 
 #define VST3_SUBCATEGORY "Fx|Distortion"
+
+#define CLAP_MANUAL_URL "https://github.com/FMR-Labs/NeuralDrive"
+#define CLAP_SUPPORT_URL "https://github.com/FMR-Labs/NeuralDrive"
+#define CLAP_DESCRIPTION "Eight classic overdrives. One powerful tool."
+#define CLAP_FEATURES "audio-effect", "distortion", "mono", "stereo"
 
 #define APP_NUM_CHANNELS 2
 #define APP_N_VECTOR_WAIT 0

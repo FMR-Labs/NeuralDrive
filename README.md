@@ -2,6 +2,10 @@
 
 **Eight Classics. One Powerful Tool.**
 
+<p align="center">
+  <img alt="Neural Drive" title="Neural Drive" src="docs/NeuralDrive.png">
+</p>
+
 From smooth, expressive overdrive to gritty distortion and full-blown saturation, Neural Drive brings eight iconic gain characters together in one versatile plugin.
 
 Powered by eight dedicated neural models, each voice captures the distinctive response and personality of its original pedal. Simply turn the rotary selector to explore eight different sonic identities.
@@ -12,13 +16,12 @@ Eight legendary tones. One simple interface. Endless inspiration.
 
 **Explore. Craft. Find. Enjoy your own sound!**
 
-Distributed as a free **Windows VST3** plugin by [FMR Labs](https://github.com/FMR-Labs). Built with **iPlug2**.
+---
 
-<p align="center">
-  <img alt="Neural Drive" title="Neural Drive" src="docs/NeuralDrive.png">
-</p>
+Distributed as a free **Windows VST3 & CLAP and macOS VST3, CLAP & AU** plugin by [FMR Labs](https://github.com/FMR-Labs). Built with **iPlug2**.
 
-> **Note:** FMR Labs is an independent personal project and is not affiliated with FMR Audio.
+> [!WARNING]
+> The **macOS build is untested**: it has only been compiled (GitHub Actions), never run on a real Mac or in a DAW. It is a **universal build (Apple Silicon and Intel), macOS 13 or later**, and neither architecture has been run yet. **Beta testers wanted**: if you have a Mac, please report your results (macOS version, Mac type Intel or Apple Silicon, DAW) by opening an issue or writing to FMRLabsVST@gmail.com.
 
 ---
 
@@ -40,8 +43,6 @@ Host (any fs, 1-2 ch)
  → Volume
  → [fs ≠ 48 kHz] resampling → host fs
 ```
-
----
 
 ## Pedal models
 
@@ -66,16 +67,9 @@ Host (any fs, 1-2 ch)
 
 Input LED thresholds are relative to a 4.5 full scale.
 
-## Installation (Windows)
+## Download
 
-> Binaries will be published on the **[Releases](../../releases)** page. Until then, there is nothing to download.
-
-1. Download the latest `.zip` from the **[Releases](../../releases)** page. It contains the plugin, a `README_FMR_NeuralDrive.txt` (installation, license, third-party notices) and the font license file.
-2. Extract the `.vst3` file.
-3. Copy it into your VST3 folder (usually `C:\Program Files\Common Files\VST3`).
-4. Rescan plugins in your DAW.
-
----
+Download the latest `.zip` for your system from the **[Releases](../../releases)** page.
 
 ## About this repository (source code notice)
 
@@ -105,11 +99,13 @@ cmake -B build -DIPLUG2_DIR=<path to iPlug2>
 cmake --build build --config Release
 ```
 
----
-
 ## License
 
 * **Source code in this repository** (iPlug2 UI and wrapper): [MIT License](LICENSE). The MIT license covers the code only. Fonts and images are not part of this repository and keep their own terms, see [THIRD_PARTY.md](THIRD_PARTY.md).
-* **Compiled binaries (`.vst3`)**: **Freeware**. Free to use in both personal and commercial music productions. You may redistribute the original, unmodified archive, free of charge. Reverse engineering, decompiling, reselling, or redistributing modified binaries is prohibited.
+* **Compiled binaries (`.vst3`, `.clap`, `.component`)**: **Freeware**. Free to use in both personal and commercial music productions. You may redistribute the original, unmodified archive, free of charge. Reverse engineering, decompiling, reselling, or redistributing modified binaries is prohibited.
 
 *VST is a trademark of Steinberg Media Technologies GmbH.*
+
+*Audio Unit is a trademark of Apple, Inc.*
+
+> **Note:** FMR Labs is an independent personal project and is not affiliated with FMR Audio.

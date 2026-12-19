@@ -29,7 +29,6 @@ void NeuralDriveGUI::Build(iplug::igraphics::IGraphics* pGraphics, float x, floa
 
 	const IRECT boitier = at(IRECT(0, 0, 266, 535));
 	const IRECT Led = at(IRECT(93, 320, 173, 418));
-//	const IRECT faceAvant = at(IRECT(7, 48, 259, 528));
 	const IRECT faceAvant = at(IRECT(7, 48, 258, 527));
 
 	const IRECT gainKnob = at(IRECT(6, 68, 86, 148));
