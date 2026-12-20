@@ -87,7 +87,7 @@ This repository contains the **iPlug2 wrapper and UI** of Neural Preamp: plugin 
 | `NeuralDriveDSP.h / .cpp` | Plugin audio callback |
 | `NeuralDriveGUI.h / .cpp` | Plugin UI |
 | `config.h` | iPlug2 plugin configuration (IDs, channels, UI size, resources) |
-| `CMakeLists.txt` | iPlug2 CMake project (VST3 target) |
+| `CMakeLists.txt` | iPlug2 CMake project (VST3, CLAP and AU target) |
 | `resources/` | Windows resources (`main.rc`, `resource.h`); images are not included |
 
 ### Building the wrapper structure (reference only)
